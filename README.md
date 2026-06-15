@@ -1,36 +1,128 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+🎓 Faculty ERP System
 
-## Getting Started
+A modern Academic ERP platform built using Next.js, TypeScript, Tailwind CSS, MongoDB Atlas, and Mongoose.
 
-First, run the development server:
+🌐 Live Demo
 
-```bash
+https://faculty-erp-beryl.vercel.app
+
+---
+
+✨ Features
+
+Authentication
+
+- Secure Login
+- Faculty Registration
+- JWT Authentication
+- Protected Routes
+
+Dashboard
+
+- Attendance Analytics
+- Weak Students Monitoring
+- Syllabus Progress
+- Academic Performance Overview
+
+Student Management
+
+- Add Students
+- Edit Student Details
+- Class-wise Organization
+- Search and Filtering
+
+Class Management
+
+- Create Classes
+- Semester and Division Support
+- Student Count Tracking
+
+Attendance Module
+
+- Subject-wise Attendance
+- Class-wise Attendance
+- Attendance Statistics
+- Performance Trends
+
+Timetable Management
+
+- Daily Schedule
+- Weekly Timetable
+- Lecture Management
+- Conflict Detection
+
+Assignments
+
+- Create Assignments
+- Upload PDF Files
+- Due Dates
+- Marks Management
+
+Quiz Module
+
+- Create Quizzes
+- Add Questions
+- Generate Quiz Links
+- View Student Results
+
+Faculty Profile
+
+- Edit Profile
+- Upload Profile Picture
+- Account Management
+
+---
+
+🛠 Tech Stack
+
+- Next.js 16
+- TypeScript
+- Tailwind CSS
+- MongoDB Atlas
+- Mongoose
+- JWT Authentication
+- Vercel
+
+---
+
+⚙️ Installation
+
+Clone repository:
+
+git clone https://github.com/amitjethva2707-me/faculty-erp.git
+cd faculty-erp
+
+Install dependencies:
+
+npm install
+
+Create ".env.local"
+
+MONGODB_URI=your_mongodb_connection_string
+JWT_SECRET=your_secret_key
+
+Run:
+
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+http://localhost:3000
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+🚀 Deployment
 
-To learn more about Next.js, take a look at the following resources:
+Deployed on Vercel:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+https://faculty-erp-beryl.vercel.app
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+👨‍💻 Author
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Amit Jethva
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+GitHub:
+
+https://github.com/amitjethva2707-me
